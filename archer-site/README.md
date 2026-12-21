@@ -45,3 +45,7 @@
 - 游戏是单个 HTML，完全静音，不用安装，不用下载，点开就能玩。
 - 存档存在浏览器的 localStorage（key `archer_rogue_save_v1`），换浏览器/清缓存会丢，正常。
 - 想要「输入暗号才能看」：静态站的暗号只是防君子（源码里看得到）。真要挡人用 Cloudflare Access（邮箱验证码）。
+
+---
+
+✅ 已接入自动更新（由鱼鱼通过 GitHub API 直接上传 archer.html / index.html）。
