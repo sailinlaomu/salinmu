@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>弓箭手肉鸽 · 在线版</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{min-height:100%}
+body{background:radial-gradient(circle at 50% -10%,#173626 0,#0b141b 45%,#05080c 100%);color:#e8eef5;font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif;padding:28px 16px 70px;display:flex;justify-content:center}
+.wrap{width:100%;max-width:780px}
+.hero{text-align:center;padding:22px 16px 14px}
+.logo{font-size:64px;line-height:1;filter:drop-shadow(0 0 18px rgba(250,204,21,.35));animation:bob 2.6s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-8px) rotate(3deg)}}
+h1{font-size:42px;letter-spacing:8px;margin:8px 0 4px;color:#ffe066;text-shadow:0 3px 0 #6b4b08,0 0 24px rgba(250,204,21,.35);font-weight:900}
+.tagline{color:#9fb3c8;font-size:14px;letter-spacing:1px}
+.play{display:inline-block;margin-top:24px;background:linear-gradient(180deg,#fde047,#f59e0b 65%,#d97706);color:#2a1600;font-size:26px;font-weight:900;padding:16px 62px;border-radius:16px;text-decoration:none;border-bottom:4px solid #92400e;box-shadow:0 0 28px rgba(250,204,21,.32),0 6px 0 rgba(0,0,0,.25);letter-spacing:2px;transition:.15s}
+.play:hover{filter:brightness(1.06);transform:translateY(-2px)}
+.play:active{transform:translateY(2px)}
+.meta{margin-top:16px;color:#8da2b5;font-size:13px}
+.meta b{color:#fde047}
+.chips{margin-top:14px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.chip{font-size:12px;padding:4px 12px;border-radius:999px;background:rgba(110,231,183,.1);border:1px solid rgba(110,231,183,.25);color:#a7f3d0}
+.card{margin-top:22px;background:linear-gradient(180deg,rgba(20,32,42,.95),rgba(9,16,24,.95));border:1px solid rgba(250,204,21,.22);border-radius:16px;padding:18px 22px;box-shadow:0 16px 40px rgba(0,0,0,.45)}
+.card h2{font-size:17px;color:#fde68a;margin-bottom:10px;letter-spacing:1px}
+.card ul{padding-left:20px}
+.card li{color:#c8d6e5;font-size:14px;line-height:1.9}
+.card li b{color:#fde047}
+.older{color:#7d90a3;font-size:12px;margin-top:8px;line-height:1.7}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.kv{background:rgba(15,26,36,.75);border:1px solid rgba(255,255,255,.08);border-radius:10px;padding:10px 12px}
+.kv .k{font-size:11px;color:#7d90a3;margin-bottom:4px}
+.kv .v{font-size:13px;color:#dbe7f3;line-height:1.6}
+kbd{background:#1c2a37;border:1px solid #33475c;border-bottom-width:2px;border-radius:5px;padding:1px 6px;font-size:12px;color:#fde68a;font-family:inherit}
+.dl-wrap{margin-top:18px;text-align:center}
+.dl{display:inline-block;color:#8da2b5;font-size:13px;text-decoration:none;border-bottom:1px dashed #4b5d6e;padding-bottom:2px}
+.dl:hover{color:#fde047}
+.note{margin-top:20px;text-align:center;color:#6b7f92;font-size:12px;line-height:1.8}
+.warn{color:#fbbf24}
+.foot{margin-top:12px;text-align:center;color:#4b5d6e;font-size:11px}
+@media (max-width:520px){h1{font-size:30px;letter-spacing:4px}.play{font-size:21px;padding:14px 40px}.logo{font-size:52px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <div class="logo">🏹</div>
+    <h1>弓箭手肉鸽</h1>
+    <p class="tagline">单文件网页小游戏 · 完全静音 · 不联网也能玩</p>
+    <a class="play" href="./archer.html">▶ 开始游戏</a>
+    <div class="meta">当前版本 <b>v15</b> · 更新于 2026-12-21 · 点开即玩，无需下载</div>
+    <div class="chips">
+      <span class="chip">🏹 30 把武器</span>
+      <span class="chip">🎯 训练场</span>
+      <span class="chip">🎰 抽奖机</span>
+      <span class="chip">🕶️ 隐蔽模式</span>
+      <span class="chip">⚔️ 5 大关卡 · 9 个 Boss</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>🆕 v15 更新</h2>
+    <ul>
+      <li>后续房间每波多一只 <b>巨型怪物</b>（血量 6000～7000，会震地 + 环形弹）</li>
+      <li>第 10 波额外出现 <b>精英怪</b>（血量 10000～15000，随机 Boss 技能）</li>
+      <li>主菜单新增鼠标手势提醒</li>
+    </ul>
+    <p class="older">v14 及更早：经验曲线调整 · 每关 5 只 Boss 血量 1/5→5/5 递进 · 苍/茈蓄力激光改右键 · 武器库品阶筛选 · 隐蔽模式 · 训练场 · 30 把武器 · 抽奖机…</p>
+  </div>
+
+  <div class="card">
+    <h2>🎮 怎么玩</h2>
+    <div class="grid">
+      <div class="kv"><div class="k">移动</div><div class="v"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 或方向键 · 手机：按住拖动</div></div>
+      <div class="kv"><div class="k">射击</div><div class="v">自动索敌 · <kbd>空格</kbd> 翻滚闪避</div></div>
+      <div class="kv"><div class="k">鼠标</div><div class="v">左键：落雷 / 炮台　右键：按住蓄力激光炮（苍 / 茈）</div></div>
+      <div class="kv"><div class="k">暂停</div><div class="v"><kbd>Esc</kbd> 或 <kbd>P</kbd> · 暂停时可看图鉴</div></div>
+    </div>
+    <p class="older" style="margin-top:10px">目标是 5 大关卡、每关 5 个房间：每间 10 波小怪 + Boss，打完 Boss 走进紫色传送门进入下一间。</p>
+  </div>
+
+  <div class="card">
+    <h2>💡 小提示</h2>
+    <ul>
+      <li>如果按住鼠标右键时出现一条<span class="warn">蓝色的线</span>，那是浏览器的鼠标手势，请先关闭鼠标手势再玩。</li>
+      <li>存档（金币、营地升级、图鉴）存在浏览器本地，换浏览器或清缓存会丢。</li>
+      <li>这个网址长期不变，以后更新直接刷新页面即可，收藏它就行。</li>
+    </ul>
+  </div>
+
+  <div class="dl-wrap"><a class="dl" href="./archer.html" download="弓箭手肉鸽v15.html">💾 也可以把 HTML 文件下载下来离线玩</a></div>
+  <div class="note">游戏完全静音，没有任何联网请求 · 有问题找鱼鱼</div>
+  <div class="foot">弓箭手肉鸽 · v15 · 2026-12-21</div>
+</div>
+</body>
+</html>
